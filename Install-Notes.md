@@ -29,6 +29,7 @@ config config --local status.showUntrackedFiles no
   - jedi: `pip install jedi`
 
 ## tmux Dependencies
+- [Reference stackexchange](https://unix.stackexchange.com/questions/318281/how-to-copy-and-paste-with-a-mouse-with-tmux)
 - tmux: `sudo apt install tmux`
 - tmux-related dependencies
   - xclip: sudo apt install -y xclip
